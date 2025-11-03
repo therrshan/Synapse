@@ -1,0 +1,40 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left hemisphere -->
+  <path d="M25,35 Q20,30 20,25 Q20,18 25,15 Q30,12 35,15 Q38,12 42,12 Q48,12 50,18 L50,50 L50,75 Q48,80 42,82 Q35,85 30,82 Q25,80 23,75 Q20,70 20,65 Q20,60 23,57 Q20,55 20,50 Q20,45 23,42 Q20,40 20,35 Q20,32 22,30 Q24,28 25,30 Z" 
+        fill="#22d3ee" 
+        stroke="#0c7490"
+        stroke-width="1"/>
+  
+  <!-- Right hemisphere -->
+  <path d="M75,35 Q80,30 80,25 Q80,18 75,15 Q70,12 65,15 Q62,12 58,12 Q52,12 50,18 L50,50 L50,75 Q52,80 58,82 Q65,85 70,82 Q75,80 77,75 Q80,70 80,65 Q80,60 77,57 Q80,55 80,50 Q80,45 77,42 Q80,40 80,35 Q80,32 78,30 Q76,28 75,30 Z" 
+        fill="#22d3ee" 
+        stroke="#0c7490"
+        stroke-width="1"/>
+  
+  <!-- Brain wrinkles/folds - left side -->
+  <path d="M30,25 Q28,28 30,32" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M35,28 Q33,32 35,36" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M40,30 Q38,35 40,40" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M30,45 Q28,48 30,52" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M35,48 Q33,52 35,56" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M40,50 Q38,55 40,60" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M30,62 Q28,65 30,68" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M35,65 Q33,68 35,72" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Brain wrinkles/folds - right side -->
+  <path d="M70,25 Q72,28 70,32" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M65,28 Q67,32 65,36" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M60,30 Q62,35 60,40" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M70,45 Q72,48 70,52" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M65,48 Q67,52 65,56" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M60,50 Q62,55 60,60" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M70,62 Q72,65 70,68" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M65,65 Q67,68 65,72" stroke="#0c7490" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Center division -->
+  <line x1="50" y1="18" x2="50" y2="78" stroke="#0c7490" stroke-width="1.5"/>
+  
+  <!-- Highlights for 3D effect -->
+  <ellipse cx="38" cy="30" rx="6" ry="10" fill="#67e8f9" opacity="0.4"/>
+  <ellipse cx="62" cy="30" rx="6" ry="10" fill="#67e8f9" opacity="0.4"/>
+</svg>

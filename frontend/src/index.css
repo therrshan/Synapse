@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 15% 8%;
+    --foreground: 180 5% 95%;
+    --card: 220 15% 10%;
+    --card-foreground: 180 5% 95%;
+    --popover: 220 15% 10%;
+    --popover-foreground: 180 5% 95%;
+    --primary: 180 80% 50%;
+    --primary-foreground: 220 15% 8%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 180 5% 95%;
+    --muted: 220 15% 15%;
+    --muted-foreground: 180 5% 60%;
+    --accent: 220 15% 15%;
+    --accent-foreground: 180 80% 50%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 180 5% 95%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 180 80% 50%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 220 15% 8%;
+    --foreground: 180 5% 95%;
+    --card: 220 15% 10%;
+    --card-foreground: 180 5% 95%;
+    --popover: 220 15% 10%;
+    --popover-foreground: 180 5% 95%;
+    --primary: 180 80% 50%;
+    --primary-foreground: 220 15% 8%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 180 5% 95%;
+    --muted: 220 15% 15%;
+    --muted-foreground: 180 5% 60%;
+    --accent: 220 15% 15%;
+    --accent-foreground: 180 80% 50%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 180 5% 95%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 180 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+  
+  /* Cyberpunk glow effects */
+  .glow-text {
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+  }
+  
+  .glow-border {
+    box-shadow: 0 0 10px rgba(34, 211, 238, 0.2);
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary) / 0.3);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary) / 0.5);
+  }
+}
