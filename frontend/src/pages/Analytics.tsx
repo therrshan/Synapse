@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/Card';
 import { LineChart, Line, BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
-import { Activity, Zap, DollarSign, MessageSquare, TrendingUp, RefreshCw } from 'lucide-react';
+import { Activity, Zap, DollarSign, MessageSquare, RefreshCw } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { apiService } from '../services/api';
 
@@ -247,7 +247,7 @@ export default function Analytics() {
                   fill="#8884d8"
                   dataKey="value"
                 >
-                  {taskChartData.map((entry, index) => (
+                  {taskChartData.map((_entry, index) => (
                     <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
                   ))}
                 </Pie>

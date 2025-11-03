@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/Card.tsx';
-import { Button } from '../components/ui/Button';
-import { Settings as SettingsIcon, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import { apiService } from '../services/api';
 import { useStore } from '../store/useStore';
 
